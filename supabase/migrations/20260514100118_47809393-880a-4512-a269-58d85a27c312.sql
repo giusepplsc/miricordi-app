@@ -1,0 +1,1 @@
+ALTER TABLE public.reminders_cloud ADD COLUMN IF NOT EXISTS intent text;
